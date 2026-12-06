@@ -8,7 +8,7 @@ Kotohiko forwards your own new posts on X to Bluesky within 15 minutes. Threads 
 
 The name comes from Japanese: _koto_ (言) means "words", and _hiko_ comes from _yamabiko_ (山彦), the mountain spirit that echoes your voice back.
 
-- **Use it:** a free hosted beta is opening soon at [kotohiko.com](https://kotohiko.com).
+- **Use it:** sign up for the free hosted beta at [kotohiko.com](https://kotohiko.com). Spots are limited; when they are full, you join a waitlist.
 - **Run your own:** see [Deploy your own](https://github.com/kotohiko-dev/kotohiko#deploy-your-own).
 - **Contribute:** read [CONTRIBUTING.md](https://github.com/kotohiko-dev/kotohiko/blob/develop/CONTRIBUTING.md), then open an issue or a pull request.
 - **Report a security problem:** use [private security advisories](https://github.com/kotohiko-dev/kotohiko/security/advisories/new).
